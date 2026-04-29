@@ -1,0 +1,504 @@
+{
+  "@@locale": "es",
+  "appTitle": "Orkela Fit",
+
+  "navHome": "Inicio",
+  "navPlan": "Plan",
+  "navTrain": "Entrenar",
+  "navHistory": "Historial",
+  "navProfile": "Perfil",
+
+  "onboardingWelcome": "Bienvenido a Orkela Fit",
+  "onboardingWelcomeDesc": "Tu companero de entrenamiento personal. Configuremos tu perfil para crear el plan perfecto para ti.",
+  "onboardingStart": "Comenzar",
+  "onboardingNext": "Siguiente",
+  "onboardingBack": "Atras",
+  "onboardingFinish": "Finalizar",
+
+  "profileName": "Nombre",
+  "profileAge": "Edad",
+  "profileWeight": "Peso (kg)",
+  "profileHeight": "Altura (cm)",
+  "profileGender": "Genero",
+  "profileGenderMale": "Masculino",
+  "profileGenderFemale": "Femenino",
+  "profileGenderOther": "Otro",
+
+  "goalTitle": "Cual es tu objetivo?",
+  "goalLoseWeight": "Bajar de peso",
+  "goalLoseWeightDesc": "Quemar grasa y reducir peso corporal con cardio y entrenamiento de altas repeticiones",
+  "goalGainMuscle": "Ganar musculo",
+  "goalGainMuscleDesc": "Construir masa muscular con sobrecarga progresiva y entrenamiento de hipertrofia",
+  "goalMaintain": "Mantener",
+  "goalMaintainDesc": "Mantener tu nivel actual de condicion fisica con rutinas equilibradas",
+
+  "locationTitle": "Donde entrenas?",
+  "locationHome": "Casa",
+  "locationHomeDesc": "Entrenamiento con mancuernas, barra Z, peso corporal",
+  "locationGym": "Gimnasio",
+  "locationGymDesc": "Acceso completo a maquinas, barras y equipo",
+
+  "muscleGroupTitle": "Que zonas quieres entrenar?",
+  "muscleGroupFullBody": "Cuerpo completo",
+  "muscleGroupSelectAreas": "Seleccionar zonas especificas",
+
+  "levelTitle": "Nivel de experiencia",
+  "levelBeginner": "Principiante",
+  "levelBeginnerDesc": "Menos de 6 meses entrenando",
+  "levelIntermediate": "Intermedio",
+  "levelIntermediateDesc": "De 6 meses a 2 anos entrenando",
+  "levelAdvanced": "Avanzado",
+  "levelAdvancedDesc": "Mas de 2 anos de entrenamiento constante",
+
+  "daysPerWeekTitle": "Cuantos dias por semana?",
+  "daysPerWeek": "{count} dias",
+  "@daysPerWeek": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+
+  "trainingPlan": "Plan de Entrenamiento",
+  "generatePlan": "Generar Plan",
+  "regeneratePlan": "Regenerar Plan",
+  "currentPlan": "Plan Actual",
+  "noPlanYet": "Aun no tienes un plan. Genera uno basado en tu perfil!",
+  "planDay": "Dia {number}",
+  "@planDay": {
+    "placeholders": {
+      "number": { "type": "int" }
+    }
+  },
+
+  "exercises": "Ejercicios",
+  "exerciseSets": "{count} series",
+  "@exerciseSets": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "exerciseReps": "{count} reps",
+  "@exerciseReps": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "exerciseRest": "{seconds}s descanso",
+  "@exerciseRest": {
+    "placeholders": {
+      "seconds": { "type": "int" }
+    }
+  },
+  "exerciseDuration": "Tiempo",
+  "exerciseDurationSeconds": "{seconds}s",
+  "@exerciseDurationSeconds": {
+    "placeholders": {
+      "seconds": { "type": "int" }
+    }
+  },
+  "exerciseWeight": "{weight} kg",
+  "@exerciseWeight": {
+    "placeholders": {
+      "weight": { "type": "double" }
+    }
+  },
+
+  "workout": "Entrenamiento",
+  "startWorkout": "Iniciar Entrenamiento",
+  "finishWorkout": "Finalizar Entrenamiento",
+  "workoutInProgress": "Entrenamiento en curso",
+  "workoutComplete": "Entrenamiento completado!",
+  "workoutDuration": "Duracion: {minutes} min",
+  "@workoutDuration": {
+    "placeholders": {
+      "minutes": { "type": "int" }
+    }
+  },
+  "restTimer": "Temporizador de Descanso",
+  "skipRest": "Saltar Descanso",
+  "setComplete": "Serie {current} de {total}",
+  "@setComplete": {
+    "placeholders": {
+      "current": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+
+  "history": "Historial",
+  "noWorkoutsYet": "Aun no hay entrenamientos. Comienza tu primera sesion!",
+  "workoutsThisWeek": "Esta semana",
+  "workoutsThisMonth": "Este mes",
+  "sessionDuration": "{minutes} min",
+  "@sessionDuration": {
+    "placeholders": {
+      "minutes": { "type": "int" }
+    }
+  },
+  "setsLogged": "{count} series",
+  "@setsLogged": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "sessionDetails": "Detalles de Sesion",
+  "noSessionsOnDate": "Sin sesiones en esta fecha",
+
+  "stats": "Estadisticas",
+  "totalWorkouts": "Total de Entrenamientos",
+  "currentStreak": "Racha Actual",
+  "totalVolume": "Volumen Total",
+  "weeklyProgress": "Progreso Semanal",
+  "avgDuration": "Duracion Prom.",
+  "volumeUnit": "kg",
+  "daysUnit": "dias",
+  "minUnit": "min",
+  "noStatsYet": "Completa tu primer entrenamiento para ver estadisticas",
+  "last4Weeks": "Ultimas 4 Semanas",
+  "workoutsPerWeek": "Entrenamientos por Semana",
+  "weekAbbr": "S{number}",
+  "@weekAbbr": {
+    "placeholders": {
+      "number": { "type": "int" }
+    }
+  },
+
+  "settings": "Ajustes",
+  "settingsLanguage": "Idioma",
+  "settingsTheme": "Tema",
+  "settingsThemeDark": "Oscuro",
+  "settingsThemeLight": "Claro",
+  "settingsNotifications": "Notificaciones",
+  "settingsNotificationsEnabled": "Activadas",
+  "settingsNotificationsTime": "Hora del recordatorio",
+  "settingsNotificationsDays": "Dias de entrenamiento",
+
+  "profile": "Perfil",
+  "editProfile": "Editar Perfil",
+  "save": "Guardar",
+  "cancel": "Cancelar",
+  "delete": "Eliminar",
+  "confirm": "Confirmar",
+  "error": "Error",
+  "retry": "Reintentar",
+  "loading": "Cargando...",
+
+  "notificationTitle": "Hora de entrenar!",
+  "notificationBody": "Hoy toca: {dayName}",
+  "@notificationBody": {
+    "placeholders": {
+      "dayName": { "type": "String" }
+    }
+  },
+
+  "muscle_chest": "Pecho",
+  "muscle_back": "Espalda",
+  "muscle_shoulders": "Hombros",
+  "muscle_biceps": "Biceps",
+  "muscle_triceps": "Triceps",
+  "muscle_legs": "Piernas",
+  "muscle_abs": "Abdomen",
+  "muscle_glutes": "Gluteos",
+
+  "ex_flat_bench_press": "Press de Banca Plano",
+  "ex_flat_bench_press_desc": "Acuestate en un banco plano y empuja la barra hacia arriba. Manten los pies firmes en el suelo y la espalda ligeramente arqueada.",
+  "ex_incline_bench_press": "Press de Banca Inclinado",
+  "ex_incline_bench_press_desc": "Empuja la barra en un banco inclinado a 30-45 grados. Trabaja la parte superior del pecho.",
+  "ex_decline_bench_press": "Press de Banca Declinado",
+  "ex_decline_bench_press_desc": "Empuja la barra en un banco declinado. Trabaja las fibras inferiores del pecho.",
+  "ex_dumbbell_chest_press": "Press de Pecho con Mancuernas",
+  "ex_dumbbell_chest_press_desc": "Acuestate en una superficie plana y empuja las mancuernas hacia arriba. Permite mayor rango de movimiento.",
+  "ex_incline_dumbbell_press": "Press Inclinado con Mancuernas",
+  "ex_incline_dumbbell_press_desc": "Empuja mancuernas en un banco inclinado. Trabaja pecho superior con movimiento independiente de brazos.",
+  "ex_dumbbell_flyes": "Aperturas con Mancuernas",
+  "ex_dumbbell_flyes_desc": "Acuestate y abre los brazos con mancuernas, luego junta las manos sobre el pecho.",
+  "ex_cable_crossover": "Cruce de Cables",
+  "ex_cable_crossover_desc": "De pie entre las estaciones de cable, lleva las asas juntas frente a tu pecho.",
+  "ex_push_ups": "Flexiones",
+  "ex_push_ups_desc": "Ejercicio clasico con peso corporal. Manten el cuerpo recto y baja el pecho al suelo.",
+  "ex_wide_push_ups": "Flexiones Abiertas",
+  "ex_wide_push_ups_desc": "Flexiones con manos mas separadas que el ancho de hombros. Mayor activacion del pecho.",
+  "ex_diamond_push_ups": "Flexiones Diamante",
+  "ex_diamond_push_ups_desc": "Flexiones con las manos juntas formando un diamante. Trabaja pecho interno y triceps.",
+  "ex_chest_dips": "Fondos para Pecho",
+  "ex_chest_dips_desc": "Inclinate hacia adelante en barras paralelas y baja. Enfatiza la parte inferior del pecho.",
+  "ex_pec_deck": "Pec Deck",
+  "ex_pec_deck_desc": "Sientate en la maquina pec deck y junta las almohadillas frente a tu pecho.",
+  "ex_wall_push_ups": "Flexiones en Pared",
+  "ex_wall_push_ups_desc": "De pie frente a una pared, coloca las manos a la altura de los hombros y empuja tu cuerpo. Perfecto para principiantes.",
+  "ex_knee_push_ups": "Flexiones de Rodillas",
+  "ex_knee_push_ups_desc": "Flexiones con las rodillas apoyadas en el suelo. Reduce el peso corporal para facilitar el movimiento a principiantes.",
+  "ex_incline_push_ups": "Flexiones Inclinadas",
+  "ex_incline_push_ups_desc": "Flexiones con las manos en una superficie elevada como un banco o silla. Mas facil que las flexiones normales.",
+
+  "ex_pull_ups": "Dominadas",
+  "ex_pull_ups_desc": "Cuelgate de una barra con agarre prono. Sube hasta que tu barbilla pase la barra.",
+  "ex_chin_ups": "Dominadas Supinas",
+  "ex_chin_ups_desc": "Cuelgate de una barra con agarre supino. Sube. Tambien trabaja biceps.",
+  "ex_lat_pulldown": "Jalon al Pecho",
+  "ex_lat_pulldown_desc": "Sientate en la maquina de jalon y lleva la barra al pecho con agarre amplio.",
+  "ex_barbell_row": "Remo con Barra",
+  "ex_barbell_row_desc": "Inclinate hacia adelante con espalda recta y rema la barra hacia la parte baja del pecho.",
+  "ex_dumbbell_row": "Remo con Mancuerna",
+  "ex_dumbbell_row_desc": "Coloca una rodilla en el banco y rema la mancuerna hacia la cadera. Trabaja un lado a la vez.",
+  "ex_seated_cable_row": "Remo en Cable Sentado",
+  "ex_seated_cable_row_desc": "Sientate en la maquina de remo con cable y lleva el asa hacia tu abdomen.",
+  "ex_t_bar_row": "Remo en T",
+  "ex_t_bar_row_desc": "Coloca la barra entre tus piernas y rema el peso hacia el pecho. Desarrolla grosor en la espalda.",
+  "ex_face_pulls": "Face Pulls",
+  "ex_face_pulls_desc": "Tira del accesorio de cuerda hacia tu cara con los codos altos. Excelente para deltoides posterior y postura.",
+  "ex_deadlift": "Peso Muerto",
+  "ex_deadlift_desc": "De pie con pies al ancho de cadera, agarra la barra y levanta extendiendo caderas y rodillas. Ejercicio compuesto de cuerpo completo.",
+  "ex_superman": "Superman",
+  "ex_superman_desc": "Acuestate boca abajo y levanta simultaneamente brazos y piernas del suelo. Manten brevemente.",
+  "ex_reverse_snow_angels": "Angeles de Nieve Invertidos",
+  "ex_reverse_snow_angels_desc": "Acuestate boca abajo con brazos sobre la cabeza. Barre los brazos por el suelo en arco hacia los lados.",
+
+  "ex_overhead_press": "Press Militar",
+  "ex_overhead_press_desc": "Empuja una barra sobre la cabeza desde la altura de los hombros. De pie con pies al ancho de hombros.",
+  "ex_dumbbell_shoulder_press": "Press de Hombro con Mancuernas",
+  "ex_dumbbell_shoulder_press_desc": "Empuja mancuernas sobre la cabeza desde la altura de los hombros. Sentado o de pie.",
+  "ex_arnold_press": "Press Arnold",
+  "ex_arnold_press_desc": "Comienza con las palmas hacia ti, rota mientras empujas hacia arriba. Trabaja las tres cabezas del deltoides.",
+  "ex_lateral_raises": "Elevaciones Laterales",
+  "ex_lateral_raises_desc": "Levanta mancuernas hacia los lados hasta que los brazos esten paralelos al suelo. Trabaja deltoides lateral.",
+  "ex_front_raises": "Elevaciones Frontales",
+  "ex_front_raises_desc": "Levanta mancuernas al frente hasta la altura de los hombros. Trabaja deltoides anterior.",
+  "ex_rear_delt_flyes": "Aperturas de Deltoides Posterior",
+  "ex_rear_delt_flyes_desc": "Inclinate hacia adelante y levanta mancuernas hacia los lados. Trabaja deltoides posterior.",
+  "ex_upright_row": "Remo al Menton",
+  "ex_upright_row_desc": "Tira de la barra recta hacia arriba a lo largo del cuerpo hasta la altura del menton. Trabaja trapecios y deltoides.",
+  "ex_shrugs": "Encogimientos",
+  "ex_shrugs_desc": "Sostene mancuernas a los lados y levanta los hombros hacia las orejas.",
+  "ex_pike_push_ups": "Flexiones Pike",
+  "ex_pike_push_ups_desc": "Flexiones con caderas elevadas, cuerpo en V invertida. Trabaja hombros como un press sobre la cabeza.",
+  "ex_military_press": "Press Militar Estricto",
+  "ex_military_press_desc": "Press de barra estricto sobre la cabeza sin impulso de piernas. De pie o sentado con rack.",
+
+  "ex_barbell_curl": "Curl con Barra",
+  "ex_barbell_curl_desc": "De pie, curla una barra con agarre supino. Manten los codos pegados al cuerpo.",
+  "ex_dumbbell_curl": "Curl con Mancuernas",
+  "ex_dumbbell_curl_desc": "Curla mancuernas alternando o simultaneamente. Controla el descenso.",
+  "ex_hammer_curl": "Curl Martillo",
+  "ex_hammer_curl_desc": "Curla mancuernas con agarre neutro (martillo). Trabaja braquial y antebrazos.",
+  "ex_concentration_curl": "Curl de Concentracion",
+  "ex_concentration_curl_desc": "Sentado, curla una mancuerna con el codo apoyado en la cara interna del muslo.",
+  "ex_preacher_curl": "Curl en Banco Scott",
+  "ex_preacher_curl_desc": "Curla en un banco Scott para aislar los biceps. Usa barra EZ para mayor comodidad.",
+  "ex_incline_dumbbell_curl": "Curl Inclinado con Mancuernas",
+  "ex_incline_dumbbell_curl_desc": "Curla mancuernas sentado en un banco inclinado. Proporciona mayor estiramiento.",
+  "ex_cable_curl": "Curl en Cable",
+  "ex_cable_curl_desc": "Curla usando una maquina de cable para tension constante durante todo el movimiento.",
+  "ex_ez_bar_curl": "Curl con Barra EZ",
+  "ex_ez_bar_curl_desc": "Curla con una barra EZ. El agarre angulado reduce la tension en las munecas.",
+  "ex_reverse_curl": "Curl Inverso",
+  "ex_reverse_curl_desc": "Curla con agarre prono (por encima). Trabaja braquiorradial y antebrazos.",
+
+  "ex_close_grip_bench": "Press de Banca Agarre Cerrado",
+  "ex_close_grip_bench_desc": "Press de banca con manos al ancho de hombros o mas juntas. Enfatiza triceps.",
+  "ex_tricep_dips": "Fondos para Triceps",
+  "ex_tricep_dips_desc": "Fondos con cuerpo recto en barras paralelas o silla. Manten los codos pegados al cuerpo.",
+  "ex_skull_crushers": "Rompecraneos",
+  "ex_skull_crushers_desc": "Acuestate en un banco y baja la barra o mancuernas hacia la frente, luego extiende los brazos.",
+  "ex_tricep_pushdown": "Extension de Triceps en Polea",
+  "ex_tricep_pushdown_desc": "Empuja la barra hacia abajo en una maquina de cable. Manten los codos fijos.",
+  "ex_overhead_tricep_extension": "Extension de Triceps sobre Cabeza",
+  "ex_overhead_tricep_ext_desc": "Sostene una mancuerna sobre la cabeza con ambas manos y baja detras de la cabeza.",
+  "ex_kickbacks": "Patada de Triceps",
+  "ex_kickbacks_desc": "Inclinate hacia adelante y extiende la mancuerna hacia atras. Aprieta el triceps en la extension completa.",
+  "ex_diamond_push_ups_tricep": "Flexiones Diamante (Triceps)",
+  "ex_diamond_push_ups_tricep_desc": "Flexiones con manos en posicion diamante, enfocando la activacion del triceps.",
+  "ex_rope_pushdown": "Extension con Cuerda",
+  "ex_rope_pushdown_desc": "Empuja la cuerda hacia abajo y separa los extremos al final para maxima contraccion.",
+
+  "ex_barbell_squat": "Sentadilla con Barra",
+  "ex_barbell_squat_desc": "Coloca la barra en la parte alta de tu espalda y baja hasta que los muslos esten paralelos o por debajo.",
+  "ex_goblet_squat": "Sentadilla Goblet",
+  "ex_goblet_squat_desc": "Sostene una mancuerna pegada al pecho y realiza una sentadilla. Excelente para aprender la tecnica.",
+  "ex_leg_press": "Prensa de Piernas",
+  "ex_leg_press_desc": "Sientate en la prensa de piernas y empuja la plataforma extendiendo tus piernas.",
+  "ex_lunges": "Desplantes",
+  "ex_lunges_desc": "Da un paso adelante y baja la rodilla trasera hacia el suelo. Alterna piernas.",
+  "ex_bulgarian_split_squat": "Sentadilla Bulgara",
+  "ex_bulgarian_split_squat_desc": "Coloca el pie trasero en un banco y baja con la pierna delantera. Trabaja cuadriceps y gluteos.",
+  "ex_leg_curl": "Curl de Pierna",
+  "ex_leg_curl_desc": "Acuestate en la maquina de curl y lleva los talones hacia los gluteos.",
+  "ex_leg_extension": "Extension de Pierna",
+  "ex_leg_extension_desc": "Sientate en la maquina y extiende las piernas hacia adelante. Aisla cuadriceps.",
+  "ex_calf_raises": "Elevaciones de Pantorrilla",
+  "ex_calf_raises_desc": "De pie sobre las puntas de los pies, levanta los talones. Sostene mancuernas para peso adicional.",
+  "ex_romanian_deadlift": "Peso Muerto Rumano",
+  "ex_romanian_deadlift_desc": "Inclina las caderas con ligera flexion de rodillas, bajando el peso a lo largo de las piernas.",
+  "ex_wall_sit": "Sentadilla en Pared",
+  "ex_wall_sit_desc": "Apoyate contra una pared con las rodillas a 90 grados. Manten la posicion por tiempo.",
+  "ex_step_ups": "Subidas al Banco",
+  "ex_step_ups_desc": "Sube a un banco o plataforma impulsandote con el talon. Alterna piernas.",
+  "ex_sumo_squat": "Sentadilla Sumo",
+  "ex_sumo_squat_desc": "Sentadilla con postura amplia y puntas de los pies hacia afuera. Sostene una mancuerna con ambas manos.",
+  "ex_front_squat": "Sentadilla Frontal",
+  "ex_front_squat_desc": "Sostene la barra frente a los hombros y baja. Enfatiza cuadriceps.",
+  "ex_hack_squat": "Sentadilla Hack",
+  "ex_hack_squat_desc": "Sentadilla en la maquina hack. Movimiento guiado enfocado en cuadriceps.",
+
+  "ex_crunches": "Abdominales",
+  "ex_crunches_desc": "Acuestate boca arriba con rodillas flexionadas. Despega los hombros del suelo hacia las rodillas.",
+  "ex_plank": "Plancha",
+  "ex_plank_desc": "Manten la posicion de flexion sobre los antebrazos. Manten el cuerpo en linea recta.",
+  "ex_side_plank": "Plancha Lateral",
+  "ex_side_plank_desc": "Soporta tu cuerpo de lado sobre un antebrazo. Trabaja oblicuos y estabilidad del core.",
+  "ex_russian_twist": "Giro Ruso",
+  "ex_russian_twist_desc": "Sentado con rodillas flexionadas, inclinate ligeramente hacia atras y rota el torso de lado a lado.",
+  "ex_leg_raises": "Elevacion de Piernas",
+  "ex_leg_raises_desc": "Acuestate boca arriba y levanta las piernas a 90 grados sin flexionar las rodillas.",
+  "ex_hanging_leg_raises": "Elevacion de Piernas Colgado",
+  "ex_hanging_leg_raises_desc": "Cuelgate de una barra y levanta las piernas a 90 grados. Ejercicio avanzado de core.",
+  "ex_bicycle_crunches": "Abdominales Bicicleta",
+  "ex_bicycle_crunches_desc": "Alterna llevando cada codo a la rodilla opuesta en un movimiento de pedaleo.",
+  "ex_mountain_climbers": "Escaladores",
+  "ex_mountain_climbers_desc": "En posicion de flexion, alterna llevando las rodillas hacia el pecho rapidamente.",
+  "ex_ab_wheel_rollout": "Rueda Abdominal",
+  "ex_ab_wheel_rollout_desc": "De rodillas, rueda la rueda abdominal hacia adelante extendiendo el cuerpo, luego regresa.",
+  "ex_cable_crunch": "Crunch en Cable",
+  "ex_cable_crunch_desc": "De rodillas frente a una maquina de cable, realiza un crunch contra la resistencia.",
+  "ex_dead_bug": "Dead Bug",
+  "ex_dead_bug_desc": "Acuestate boca arriba y alterna extendiendo brazo y pierna opuestos manteniendo la espalda plana.",
+  "ex_flutter_kicks": "Patadas de Aleteo",
+  "ex_flutter_kicks_desc": "Acuestate boca arriba y alterna patadas rapidas arriba y abajo con las piernas.",
+
+  "ex_hip_thrust": "Empuje de Cadera",
+  "ex_hip_thrust_desc": "Sientate con la parte alta de la espalda en un banco, coloca peso en las caderas y empuja hacia arriba.",
+  "ex_glute_bridge": "Puente de Gluteos",
+  "ex_glute_bridge_desc": "Acuestate boca arriba, pies planos, y levanta las caderas apretando los gluteos.",
+  "ex_single_leg_glute_bridge": "Puente de Gluteo a Una Pierna",
+  "ex_single_leg_glute_bridge_desc": "Realiza un puente de gluteos con una pierna extendida. Trabaja cada gluteo individualmente.",
+  "ex_donkey_kicks": "Patada de Burro",
+  "ex_donkey_kicks_desc": "En cuatro puntos, impulsa un talon hacia el techo. Manten la rodilla a 90 grados.",
+  "ex_fire_hydrants": "Hidrante",
+  "ex_fire_hydrants_desc": "En cuatro puntos, levanta una rodilla hacia el lado. Trabaja abductores de cadera y gluteos.",
+  "ex_cable_kickback": "Patada en Cable",
+  "ex_cable_kickback_desc": "Conecta una tobillera a un cable bajo y patea la pierna hacia atras. Aisla gluteos.",
+  "ex_sumo_deadlift": "Peso Muerto Sumo",
+  "ex_sumo_deadlift_desc": "Peso muerto con postura amplia. Mayor enfasis en gluteos y cara interna del muslo.",
+  "ex_curtsy_lunge": "Desplante Cruzado",
+  "ex_curtsy_lunge_desc": "Cruza una pierna diagonalmente detras de la otra y baja. Trabaja gluteos y cara externa del muslo.",
+  "ex_bulgarian_split_squat": "Sentadilla Bulgara",
+  "ex_bulgarian_split_squat_desc": "Coloca un pie detras de ti en un banco. Baja la cadera hasta que el muslo delantero este paralelo. Trabaja gluteos y cuadriceps.",
+
+  "selectDayToTrain": "Selecciona un dia para entrenar",
+  "exercisesCount": "{count} ejercicios",
+  "@exercisesCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "readyToTrain": "Listo para entrenar?",
+  "tapToStart": "Toca un dia para iniciar tu sesion de entrenamiento",
+  "watchTutorial": "Ver tutorial",
+
+  "weightLog": "Registro de Peso",
+  "addWeight": "Registrar Peso",
+  "currentWeight": "Peso Actual",
+  "weightProgress": "Progreso de Peso",
+  "weightHistory": "Historial",
+  "noWeightLogs": "Aun no hay registros de peso. Toca + para registrar tu peso actual.",
+
+  "markRestDay": "Marcar dia de descanso",
+  "removeRestDay": "Quitar dia de descanso",
+  "restDayMarked": "Dia de descanso",
+  "exercisesPerDayTitle": "Ejercicios por dia",
+  "exercisesPerDayAuto": "Auto",
+  "exercisesPerDayAutoDesc": "El numero de ejercicios se ajusta automaticamente segun tu nivel y objetivo",
+  "changePhoto": "Cambiar foto",
+  "takePhoto": "Tomar foto",
+  "chooseFromGallery": "Elegir de galeria",
+  "weightReminderTitle": "Registra tu peso",
+  "weightReminderBody": "Han pasado 15 dias desde tu ultimo registro de peso. Actualiza tu progreso!",
+  "addExercise": "Agregar ejercicio",
+
+  "dayCompleted": "Completado",
+  "weekComplete": "Semana Completa!",
+  "weekProgressCount": "{completed} de {total} dias",
+  "@weekProgressCount": {
+    "placeholders": {
+      "completed": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "estimatedCalories": "Cal. Estimadas",
+  "kcalUnit": "kcal",
+  "swapExercise": "Cambiar ejercicio",
+  "removeExercise": "Quitar ejercicio",
+
+  "levelLabel": "Nivel {level}",
+  "@levelLabel": {
+    "placeholders": {
+      "level": { "type": "int" }
+    }
+  },
+  "xpProgress": "Progreso XP",
+  "xpToNextLevel": "{xp} XP para el siguiente nivel",
+  "@xpToNextLevel": {
+    "placeholders": {
+      "xp": { "type": "int" }
+    }
+  },
+  "rankRookie": "Novato",
+  "rankFighter": "Luchador",
+  "rankWarrior": "Guerrero",
+  "rankChampion": "Campeon",
+  "rankLegend": "Leyenda",
+  "rankMaster": "Maestro",
+  "achievementsTitle": "Logros",
+  "workoutsCompletedLabel": "Entrenamientos",
+  "plansCompletedLabel": "Planes completos",
+  "bestStreakLabel": "Mejor racha",
+  "avgVolumePerSession": "Vol. Promedio",
+  "performanceOverview": "Rendimiento General",
+  "radarConsistency": "Constancia",
+  "radarStreak": "Racha",
+  "radarVolume": "Volumen",
+  "radarEndurance": "Resistencia",
+  "radarDedication": "Dedicacion",
+  "xpEarnedMessage": "+{xp} XP ganados",
+  "@xpEarnedMessage": {
+    "placeholders": {
+      "xp": { "type": "int" }
+    }
+  },
+  "levelUpMessage": "Subiste al nivel {level}!",
+  "@levelUpMessage": {
+    "placeholders": {
+      "level": { "type": "int" }
+    }
+  },
+
+  "difficultyBeginner": "Principiante",
+  "difficultyIntermediate": "Intermedio",
+  "difficultyAdvanced": "Avanzado",
+  "difficultyLabel": "Dificultad",
+
+  "workoutCompleteTitle": "Entrenamiento completado!",
+  "workoutSummaryTitle": "Resumen del entrenamiento",
+  "durationLabel": "Duracion",
+  "setsCompletedLabel": "Series completadas",
+  "caloriesBurnedLabel": "Calorias quemadas",
+  "xpGainedLabel": "XP ganados",
+  "levelUpCongrats": "Felicidades! Subiste al nivel {level}!",
+  "@levelUpCongrats": {
+    "placeholders": {
+      "level": { "type": "int" }
+    }
+  },
+  "continueButton": "Continuar",
+  "minutesShort": "{min} min",
+  "@minutesShort": {
+    "placeholders": {
+      "min": { "type": "int" }
+    }
+  },
+  "kcalValue": "{kcal} kcal",
+  "@kcalValue": {
+    "placeholders": {
+      "kcal": { "type": "int" }
+    }
+  }
+}

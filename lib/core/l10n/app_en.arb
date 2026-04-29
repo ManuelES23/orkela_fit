@@ -1,0 +1,504 @@
+{
+  "@@locale": "en",
+  "appTitle": "Orkela Fit",
+
+  "navHome": "Home",
+  "navPlan": "Plan",
+  "navTrain": "Train",
+  "navHistory": "History",
+  "navProfile": "Profile",
+
+  "onboardingWelcome": "Welcome to Orkela Fit",
+  "onboardingWelcomeDesc": "Your personal training companion. Let's set up your profile to create the perfect plan for you.",
+  "onboardingStart": "Get Started",
+  "onboardingNext": "Next",
+  "onboardingBack": "Back",
+  "onboardingFinish": "Finish",
+
+  "profileName": "Name",
+  "profileAge": "Age",
+  "profileWeight": "Weight (kg)",
+  "profileHeight": "Height (cm)",
+  "profileGender": "Gender",
+  "profileGenderMale": "Male",
+  "profileGenderFemale": "Female",
+  "profileGenderOther": "Other",
+
+  "goalTitle": "What is your goal?",
+  "goalLoseWeight": "Lose Weight",
+  "goalLoseWeightDesc": "Burn fat and reduce body weight with cardio and high-rep training",
+  "goalGainMuscle": "Gain Muscle",
+  "goalGainMuscleDesc": "Build muscle mass with progressive overload and hypertrophy training",
+  "goalMaintain": "Maintain",
+  "goalMaintainDesc": "Keep your current fitness level with balanced routines",
+
+  "locationTitle": "Where do you train?",
+  "locationHome": "Home",
+  "locationHomeDesc": "Training with dumbbells, EZ bar, bodyweight",
+  "locationGym": "Gym",
+  "locationGymDesc": "Full access to machines, barbells, and equipment",
+
+  "muscleGroupTitle": "Which areas do you want to train?",
+  "muscleGroupFullBody": "Full Body",
+  "muscleGroupSelectAreas": "Select specific areas",
+
+  "levelTitle": "Experience level",
+  "levelBeginner": "Beginner",
+  "levelBeginnerDesc": "Less than 6 months of training",
+  "levelIntermediate": "Intermediate",
+  "levelIntermediateDesc": "6 months to 2 years of training",
+  "levelAdvanced": "Advanced",
+  "levelAdvancedDesc": "More than 2 years of consistent training",
+
+  "daysPerWeekTitle": "How many days per week?",
+  "daysPerWeek": "{count} days",
+  "@daysPerWeek": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+
+  "trainingPlan": "Training Plan",
+  "generatePlan": "Generate Plan",
+  "regeneratePlan": "Regenerate Plan",
+  "currentPlan": "Current Plan",
+  "noPlanYet": "No plan yet. Generate one based on your profile!",
+  "planDay": "Day {number}",
+  "@planDay": {
+    "placeholders": {
+      "number": { "type": "int" }
+    }
+  },
+
+  "exercises": "Exercises",
+  "exerciseSets": "{count} sets",
+  "@exerciseSets": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "exerciseReps": "{count} reps",
+  "@exerciseReps": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "exerciseRest": "{seconds}s rest",
+  "@exerciseRest": {
+    "placeholders": {
+      "seconds": { "type": "int" }
+    }
+  },
+  "exerciseDuration": "Duration",
+  "exerciseDurationSeconds": "{seconds}s",
+  "@exerciseDurationSeconds": {
+    "placeholders": {
+      "seconds": { "type": "int" }
+    }
+  },
+  "exerciseWeight": "{weight} kg",
+  "@exerciseWeight": {
+    "placeholders": {
+      "weight": { "type": "double" }
+    }
+  },
+
+  "workout": "Workout",
+  "startWorkout": "Start Workout",
+  "finishWorkout": "Finish Workout",
+  "workoutInProgress": "Workout in progress",
+  "workoutComplete": "Workout complete!",
+  "workoutDuration": "Duration: {minutes} min",
+  "@workoutDuration": {
+    "placeholders": {
+      "minutes": { "type": "int" }
+    }
+  },
+  "restTimer": "Rest Timer",
+  "skipRest": "Skip Rest",
+  "setComplete": "Set {current} of {total}",
+  "@setComplete": {
+    "placeholders": {
+      "current": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+
+  "history": "History",
+  "noWorkoutsYet": "No workouts yet. Start your first session!",
+  "workoutsThisWeek": "This week",
+  "workoutsThisMonth": "This month",
+  "sessionDuration": "{minutes} min",
+  "@sessionDuration": {
+    "placeholders": {
+      "minutes": { "type": "int" }
+    }
+  },
+  "setsLogged": "{count} sets",
+  "@setsLogged": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "sessionDetails": "Session Details",
+  "noSessionsOnDate": "No sessions on this date",
+
+  "stats": "Statistics",
+  "totalWorkouts": "Total Workouts",
+  "currentStreak": "Current Streak",
+  "totalVolume": "Total Volume",
+  "weeklyProgress": "Weekly Progress",
+  "avgDuration": "Avg. Duration",
+  "volumeUnit": "kg",
+  "daysUnit": "days",
+  "minUnit": "min",
+  "noStatsYet": "Complete your first workout to see statistics",
+  "last4Weeks": "Last 4 Weeks",
+  "workoutsPerWeek": "Workouts per Week",
+  "weekAbbr": "W{number}",
+  "@weekAbbr": {
+    "placeholders": {
+      "number": { "type": "int" }
+    }
+  },
+
+  "settings": "Settings",
+  "settingsLanguage": "Language",
+  "settingsTheme": "Theme",
+  "settingsThemeDark": "Dark",
+  "settingsThemeLight": "Light",
+  "settingsNotifications": "Notifications",
+  "settingsNotificationsEnabled": "Enabled",
+  "settingsNotificationsTime": "Reminder time",
+  "settingsNotificationsDays": "Training days",
+
+  "profile": "Profile",
+  "editProfile": "Edit Profile",
+  "save": "Save",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "confirm": "Confirm",
+  "error": "Error",
+  "retry": "Retry",
+  "loading": "Loading...",
+
+  "notificationTitle": "Time to train!",
+  "notificationBody": "Today: {dayName}",
+  "@notificationBody": {
+    "placeholders": {
+      "dayName": { "type": "String" }
+    }
+  },
+
+  "muscle_chest": "Chest",
+  "muscle_back": "Back",
+  "muscle_shoulders": "Shoulders",
+  "muscle_biceps": "Biceps",
+  "muscle_triceps": "Triceps",
+  "muscle_legs": "Legs",
+  "muscle_abs": "Abs",
+  "muscle_glutes": "Glutes",
+
+  "ex_flat_bench_press": "Flat Bench Press",
+  "ex_flat_bench_press_desc": "Lie on a flat bench and press the barbell upward. Keep your feet flat on the floor and your back slightly arched.",
+  "ex_incline_bench_press": "Incline Bench Press",
+  "ex_incline_bench_press_desc": "Press the barbell on an incline bench set to 30-45 degrees. Targets the upper chest.",
+  "ex_decline_bench_press": "Decline Bench Press",
+  "ex_decline_bench_press_desc": "Press the barbell on a decline bench. Targets the lower chest fibers.",
+  "ex_dumbbell_chest_press": "Dumbbell Chest Press",
+  "ex_dumbbell_chest_press_desc": "Lie on a flat surface and press dumbbells upward. Allows greater range of motion than barbell.",
+  "ex_incline_dumbbell_press": "Incline Dumbbell Press",
+  "ex_incline_dumbbell_press_desc": "Press dumbbells on an incline bench. Targets upper chest with independent arm movement.",
+  "ex_dumbbell_flyes": "Dumbbell Flyes",
+  "ex_dumbbell_flyes_desc": "Lie flat and open arms wide with dumbbells, then bring them together above your chest.",
+  "ex_cable_crossover": "Cable Crossover",
+  "ex_cable_crossover_desc": "Stand between cable stations and bring handles together in front of your chest.",
+  "ex_push_ups": "Push-ups",
+  "ex_push_ups_desc": "Classic bodyweight exercise. Keep your body straight and lower your chest to the floor.",
+  "ex_wide_push_ups": "Wide Push-ups",
+  "ex_wide_push_ups_desc": "Push-ups with hands placed wider than shoulder width. More chest activation.",
+  "ex_diamond_push_ups": "Diamond Push-ups",
+  "ex_diamond_push_ups_desc": "Push-ups with hands close together forming a diamond shape. Targets inner chest and triceps.",
+  "ex_chest_dips": "Chest Dips",
+  "ex_chest_dips_desc": "Lean forward on parallel bars and lower yourself. Emphasizes lower chest.",
+  "ex_pec_deck": "Pec Deck",
+  "ex_pec_deck_desc": "Sit on the pec deck machine and bring the pads together in front of your chest.",
+  "ex_wall_push_ups": "Wall Push-ups",
+  "ex_wall_push_ups_desc": "Stand facing a wall, place your hands at shoulder height and push your body away. Perfect for beginners.",
+  "ex_knee_push_ups": "Knee Push-ups",
+  "ex_knee_push_ups_desc": "Push-ups with knees on the floor. Reduces body weight to make the movement easier for beginners.",
+  "ex_incline_push_ups": "Incline Push-ups",
+  "ex_incline_push_ups_desc": "Push-ups with hands on an elevated surface like a bench or chair. Easier than standard push-ups.",
+
+  "ex_pull_ups": "Pull-ups",
+  "ex_pull_ups_desc": "Hang from a bar with overhand grip. Pull yourself up until your chin passes the bar.",
+  "ex_chin_ups": "Chin-ups",
+  "ex_chin_ups_desc": "Hang from a bar with underhand grip. Pull yourself up. Also works biceps.",
+  "ex_lat_pulldown": "Lat Pulldown",
+  "ex_lat_pulldown_desc": "Sit at the pulldown machine and pull the bar to your chest with a wide grip.",
+  "ex_barbell_row": "Barbell Row",
+  "ex_barbell_row_desc": "Bend forward with a flat back and row the barbell toward your lower chest.",
+  "ex_dumbbell_row": "Dumbbell Row",
+  "ex_dumbbell_row_desc": "Place one knee on a bench and row a dumbbell to your hip. Work one side at a time.",
+  "ex_seated_cable_row": "Seated Cable Row",
+  "ex_seated_cable_row_desc": "Sit at the cable row machine and pull the handle toward your abdomen.",
+  "ex_t_bar_row": "T-Bar Row",
+  "ex_t_bar_row_desc": "Straddle the T-bar and row the weight toward your chest. Builds back thickness.",
+  "ex_face_pulls": "Face Pulls",
+  "ex_face_pulls_desc": "Pull the rope attachment toward your face with elbows high. Great for rear delts and posture.",
+  "ex_deadlift": "Deadlift",
+  "ex_deadlift_desc": "Stand with feet hip-width, grip the barbell, and lift by extending hips and knees. Full body compound lift.",
+  "ex_superman": "Superman",
+  "ex_superman_desc": "Lie face down and simultaneously raise your arms and legs off the floor. Hold briefly.",
+  "ex_reverse_snow_angels": "Reverse Snow Angels",
+  "ex_reverse_snow_angels_desc": "Lie face down with arms overhead. Sweep arms along the floor in an arc to your sides.",
+
+  "ex_overhead_press": "Overhead Press",
+  "ex_overhead_press_desc": "Press a barbell overhead from shoulder height. Stand with feet shoulder width apart.",
+  "ex_dumbbell_shoulder_press": "Dumbbell Shoulder Press",
+  "ex_dumbbell_shoulder_press_desc": "Press dumbbells overhead from shoulder height. Can be done seated or standing.",
+  "ex_arnold_press": "Arnold Press",
+  "ex_arnold_press_desc": "Start with palms facing you, rotate as you press overhead. Hits all three delt heads.",
+  "ex_lateral_raises": "Lateral Raises",
+  "ex_lateral_raises_desc": "Raise dumbbells to the sides until arms are parallel to the floor. Targets side delts.",
+  "ex_front_raises": "Front Raises",
+  "ex_front_raises_desc": "Raise dumbbells in front of you to shoulder height. Targets front delts.",
+  "ex_rear_delt_flyes": "Rear Delt Flyes",
+  "ex_rear_delt_flyes_desc": "Bend forward and raise dumbbells to the sides. Targets posterior deltoid.",
+  "ex_upright_row": "Upright Row",
+  "ex_upright_row_desc": "Pull the barbell straight up along your body to chin height. Targets traps and delts.",
+  "ex_shrugs": "Shrugs",
+  "ex_shrugs_desc": "Hold dumbbells at your sides and raise your shoulders toward your ears.",
+  "ex_pike_push_ups": "Pike Push-ups",
+  "ex_pike_push_ups_desc": "Push-ups with hips raised high, body in inverted V. Targets shoulders like an overhead press.",
+  "ex_military_press": "Military Press",
+  "ex_military_press_desc": "Strict overhead barbell press with no leg drive. Standing or seated with a rack.",
+
+  "ex_barbell_curl": "Barbell Curl",
+  "ex_barbell_curl_desc": "Stand and curl a barbell with a supinated grip. Keep elbows at your sides.",
+  "ex_dumbbell_curl": "Dumbbell Curl",
+  "ex_dumbbell_curl_desc": "Curl dumbbells alternating or simultaneously. Control the descent.",
+  "ex_hammer_curl": "Hammer Curl",
+  "ex_hammer_curl_desc": "Curl dumbbells with a neutral (hammer) grip. Targets brachialis and forearms.",
+  "ex_concentration_curl": "Concentration Curl",
+  "ex_concentration_curl_desc": "Sit and curl a dumbbell with your elbow braced against your inner thigh.",
+  "ex_preacher_curl": "Preacher Curl",
+  "ex_preacher_curl_desc": "Curl on a preacher bench to isolate the biceps. Use an EZ bar for comfort.",
+  "ex_incline_dumbbell_curl": "Incline Dumbbell Curl",
+  "ex_incline_dumbbell_curl_desc": "Curl dumbbells while seated on an incline bench. Provides a greater stretch.",
+  "ex_cable_curl": "Cable Curl",
+  "ex_cable_curl_desc": "Curl using a cable machine for constant tension throughout the movement.",
+  "ex_ez_bar_curl": "EZ Bar Curl",
+  "ex_ez_bar_curl_desc": "Curl with an EZ bar. The angled grip reduces wrist strain compared to a straight bar.",
+  "ex_reverse_curl": "Reverse Curl",
+  "ex_reverse_curl_desc": "Curl with a pronated (overhand) grip. Targets brachioradialis and forearms.",
+
+  "ex_close_grip_bench": "Close-Grip Bench Press",
+  "ex_close_grip_bench_desc": "Bench press with hands placed shoulder width or narrower. Shifts emphasis to triceps.",
+  "ex_tricep_dips": "Tricep Dips",
+  "ex_tricep_dips_desc": "Dips with body upright on parallel bars or a chair. Keep elbows close to your body.",
+  "ex_skull_crushers": "Skull Crushers",
+  "ex_skull_crushers_desc": "Lie on a bench and lower a bar or dumbbells to your forehead, then extend the arms.",
+  "ex_tricep_pushdown": "Tricep Pushdown",
+  "ex_tricep_pushdown_desc": "Push a bar or rope attachment downward on a cable machine. Keep elbows pinned.",
+  "ex_overhead_tricep_extension": "Overhead Tricep Extension",
+  "ex_overhead_tricep_ext_desc": "Hold a dumbbell overhead with both hands and lower it behind your head.",
+  "ex_kickbacks": "Kickbacks",
+  "ex_kickbacks_desc": "Bend forward and extend the dumbbell backward. Squeeze the tricep at full extension.",
+  "ex_diamond_push_ups_tricep": "Diamond Push-ups (Triceps)",
+  "ex_diamond_push_ups_tricep_desc": "Push-ups with hands in diamond position, focusing on tricep engagement.",
+  "ex_rope_pushdown": "Rope Pushdown",
+  "ex_rope_pushdown_desc": "Push a rope attachment down and apart at the bottom for peak contraction.",
+
+  "ex_barbell_squat": "Barbell Squat",
+  "ex_barbell_squat_desc": "Place barbell on your upper back and squat until thighs are parallel or below.",
+  "ex_goblet_squat": "Goblet Squat",
+  "ex_goblet_squat_desc": "Hold a dumbbell close to your chest and perform a squat. Great for learning squat form.",
+  "ex_leg_press": "Leg Press",
+  "ex_leg_press_desc": "Sit on the leg press machine and push the platform away by extending your legs.",
+  "ex_lunges": "Lunges",
+  "ex_lunges_desc": "Step forward and lower your back knee toward the floor. Alternate legs.",
+  "ex_bulgarian_split_squat": "Bulgarian Split Squat",
+  "ex_bulgarian_split_squat_desc": "Place your rear foot on a bench and squat on the front leg. Targets quads and glutes.",
+  "ex_leg_curl": "Leg Curl",
+  "ex_leg_curl_desc": "Lie on the leg curl machine and curl your heels toward your glutes.",
+  "ex_leg_extension": "Leg Extension",
+  "ex_leg_extension_desc": "Sit on the leg extension machine and extend your legs forward. Isolates quadriceps.",
+  "ex_calf_raises": "Calf Raises",
+  "ex_calf_raises_desc": "Stand on the balls of your feet and raise your heels. Hold dumbbells for added weight.",
+  "ex_romanian_deadlift": "Romanian Deadlift",
+  "ex_romanian_deadlift_desc": "Hinge at the hips with a slight knee bend, lowering the weight along your legs.",
+  "ex_wall_sit": "Wall Sit",
+  "ex_wall_sit_desc": "Lean against a wall with knees at 90 degrees. Hold the position for time.",
+  "ex_step_ups": "Step-ups",
+  "ex_step_ups_desc": "Step up onto a bench or platform, driving through the heel. Alternate legs.",
+  "ex_sumo_squat": "Sumo Squat",
+  "ex_sumo_squat_desc": "Squat with a wide stance and toes pointed out. Hold a dumbbell with both hands.",
+  "ex_front_squat": "Front Squat",
+  "ex_front_squat_desc": "Hold the barbell in front of your shoulders and squat. Emphasizes quads.",
+  "ex_hack_squat": "Hack Squat",
+  "ex_hack_squat_desc": "Squat on the hack squat machine. Provides a guided movement for quad focus.",
+
+  "ex_crunches": "Crunches",
+  "ex_crunches_desc": "Lie on your back with knees bent. Curl your shoulders off the floor toward your knees.",
+  "ex_plank": "Plank",
+  "ex_plank_desc": "Hold a push-up position on your forearms. Keep your body in a straight line.",
+  "ex_side_plank": "Side Plank",
+  "ex_side_plank_desc": "Support your body sideways on one forearm. Targets obliques and core stability.",
+  "ex_russian_twist": "Russian Twist",
+  "ex_russian_twist_desc": "Sit with knees bent, lean back slightly, and rotate your torso side to side.",
+  "ex_leg_raises": "Leg Raises",
+  "ex_leg_raises_desc": "Lie on your back and raise your legs to 90 degrees without bending your knees.",
+  "ex_hanging_leg_raises": "Hanging Leg Raises",
+  "ex_hanging_leg_raises_desc": "Hang from a bar and raise your legs to 90 degrees. Advanced core exercise.",
+  "ex_bicycle_crunches": "Bicycle Crunches",
+  "ex_bicycle_crunches_desc": "Alternate bringing each elbow to the opposite knee in a cycling motion.",
+  "ex_mountain_climbers": "Mountain Climbers",
+  "ex_mountain_climbers_desc": "In push-up position, alternate driving knees toward your chest rapidly.",
+  "ex_ab_wheel_rollout": "Ab Wheel Rollout",
+  "ex_ab_wheel_rollout_desc": "Kneel and roll the ab wheel forward, extending your body, then roll back.",
+  "ex_cable_crunch": "Cable Crunch",
+  "ex_cable_crunch_desc": "Kneel in front of a cable machine and crunch downward against resistance.",
+  "ex_dead_bug": "Dead Bug",
+  "ex_dead_bug_desc": "Lie on your back and alternate extending opposite arm and leg while maintaining a flat back.",
+  "ex_flutter_kicks": "Flutter Kicks",
+  "ex_flutter_kicks_desc": "Lie on your back and alternate kicking your legs up and down in short, rapid movements.",
+
+  "ex_hip_thrust": "Hip Thrust",
+  "ex_hip_thrust_desc": "Sit with your upper back on a bench, place weight on your hips, and thrust upward.",
+  "ex_glute_bridge": "Glute Bridge",
+  "ex_glute_bridge_desc": "Lie on your back, feet flat, and raise your hips by squeezing your glutes.",
+  "ex_single_leg_glute_bridge": "Single-Leg Glute Bridge",
+  "ex_single_leg_glute_bridge_desc": "Perform a glute bridge with one leg extended. Targets each glute individually.",
+  "ex_donkey_kicks": "Donkey Kicks",
+  "ex_donkey_kicks_desc": "On all fours, drive one heel up toward the ceiling. Keep the knee at 90 degrees.",
+  "ex_fire_hydrants": "Fire Hydrants",
+  "ex_fire_hydrants_desc": "On all fours, raise one knee to the side. Targets hip abductors and glutes.",
+  "ex_cable_kickback": "Cable Kickback",
+  "ex_cable_kickback_desc": "Attach an ankle cuff to a low cable and kick your leg backward. Isolates glutes.",
+  "ex_sumo_deadlift": "Sumo Deadlift",
+  "ex_sumo_deadlift_desc": "Deadlift with a wide stance. Greater glute and inner thigh emphasis.",
+  "ex_curtsy_lunge": "Curtsy Lunge",
+  "ex_curtsy_lunge_desc": "Step one leg diagonally behind the other and lunge. Targets glutes and outer thigh.",
+  "ex_bulgarian_split_squat": "Bulgarian Split Squat",
+  "ex_bulgarian_split_squat_desc": "Place one foot behind you on a bench. Lower your hips until front thigh is parallel. Targets glutes and quads.",
+
+  "selectDayToTrain": "Select a day to start training",
+  "exercisesCount": "{count} exercises",
+  "@exercisesCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "readyToTrain": "Ready to train?",
+  "tapToStart": "Tap a day to start your workout session",
+  "watchTutorial": "Watch tutorial",
+
+  "weightLog": "Weight Log",
+  "addWeight": "Log Weight",
+  "currentWeight": "Current Weight",
+  "weightProgress": "Weight Progress",
+  "weightHistory": "History",
+  "noWeightLogs": "No weight logs yet. Tap + to log your current weight.",
+
+  "markRestDay": "Mark rest day",
+  "removeRestDay": "Remove rest day",
+  "restDayMarked": "Rest day",
+  "exercisesPerDayTitle": "Exercises per day",
+  "exercisesPerDayAuto": "Auto",
+  "exercisesPerDayAutoDesc": "Number of exercises adjusts automatically based on your level and goal",
+  "changePhoto": "Change photo",
+  "takePhoto": "Take photo",
+  "chooseFromGallery": "Choose from gallery",
+  "weightReminderTitle": "Log your weight",
+  "weightReminderBody": "It has been 15 days since your last weight log. Update your progress!",
+  "addExercise": "Add exercise",
+
+  "dayCompleted": "Completed",
+  "weekComplete": "Week Complete!",
+  "weekProgressCount": "{completed} of {total} days",
+  "@weekProgressCount": {
+    "placeholders": {
+      "completed": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "estimatedCalories": "Est. Calories",
+  "kcalUnit": "kcal",
+  "swapExercise": "Swap exercise",
+  "removeExercise": "Remove exercise",
+
+  "levelLabel": "Level {level}",
+  "@levelLabel": {
+    "placeholders": {
+      "level": { "type": "int" }
+    }
+  },
+  "xpProgress": "XP Progress",
+  "xpToNextLevel": "{xp} XP to next level",
+  "@xpToNextLevel": {
+    "placeholders": {
+      "xp": { "type": "int" }
+    }
+  },
+  "rankRookie": "Rookie",
+  "rankFighter": "Fighter",
+  "rankWarrior": "Warrior",
+  "rankChampion": "Champion",
+  "rankLegend": "Legend",
+  "rankMaster": "Master",
+  "achievementsTitle": "Achievements",
+  "workoutsCompletedLabel": "Workouts",
+  "plansCompletedLabel": "Plans completed",
+  "bestStreakLabel": "Best streak",
+  "avgVolumePerSession": "Avg. Volume",
+  "performanceOverview": "Performance Overview",
+  "radarConsistency": "Consistency",
+  "radarStreak": "Streak",
+  "radarVolume": "Volume",
+  "radarEndurance": "Endurance",
+  "radarDedication": "Dedication",
+  "xpEarnedMessage": "+{xp} XP earned",
+  "@xpEarnedMessage": {
+    "placeholders": {
+      "xp": { "type": "int" }
+    }
+  },
+  "levelUpMessage": "You reached level {level}!",
+  "@levelUpMessage": {
+    "placeholders": {
+      "level": { "type": "int" }
+    }
+  },
+
+  "difficultyBeginner": "Beginner",
+  "difficultyIntermediate": "Intermediate",
+  "difficultyAdvanced": "Advanced",
+  "difficultyLabel": "Difficulty",
+
+  "workoutCompleteTitle": "Workout Complete!",
+  "workoutSummaryTitle": "Workout Summary",
+  "durationLabel": "Duration",
+  "setsCompletedLabel": "Sets completed",
+  "caloriesBurnedLabel": "Calories burned",
+  "xpGainedLabel": "XP gained",
+  "levelUpCongrats": "Congratulations! You reached level {level}!",
+  "@levelUpCongrats": {
+    "placeholders": {
+      "level": { "type": "int" }
+    }
+  },
+  "continueButton": "Continue",
+  "minutesShort": "{min} min",
+  "@minutesShort": {
+    "placeholders": {
+      "min": { "type": "int" }
+    }
+  },
+  "kcalValue": "{kcal} kcal",
+  "@kcalValue": {
+    "placeholders": {
+      "kcal": { "type": "int" }
+    }
+  }
+}
